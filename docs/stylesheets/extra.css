@@ -603,7 +603,8 @@ body {
 	content: "";
 	position: absolute;
 	z-index: -1;
-	inset: -3rem -3rem 0;
+	/* No negative side insets: past the column they widen the page on a phone */
+	inset: -3rem 0 0;
 	background:
 		radial-gradient(ellipse 30% 60% at 32% 30%, rgba(58, 120, 224, 0.13), transparent),
 		radial-gradient(ellipse 24% 50% at 72% 25%, rgba(148, 206, 36, 0.1), transparent);
@@ -1053,4 +1054,22 @@ body {
 /* Sidebar: keep the scrollbar apart from the frame of the active item */
 .md-sidebar--primary .md-sidebar__scrollwrap {
 	padding-right: 0.4rem;
+}
+
+/* A wide formula (the matrices and vectors of flow tracing) scrolls on its own instead of widening the page on a phone */
+.md-typeset mjx-container[jax="CHTML"][display="true"] {
+	max-width: 100%;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+/* Inline formulas only on a phone: on a desktop the short ones overflow by a pixel and would show a scrollbar */
+@media screen and (max-width: 44.9375em) {
+	.md-typeset mjx-container[jax="CHTML"]:not([display="true"]) {
+		display: inline-block;
+		max-width: 100%;
+		overflow-x: auto;
+		overflow-y: hidden;
+		vertical-align: middle;
+	}
 }
