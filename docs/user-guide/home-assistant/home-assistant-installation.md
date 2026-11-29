@@ -28,18 +28,26 @@ The Wattnet integration brings the carbon footprint, water footprint, water impa
 
 The [Marketplace](https://www.home-assistant.io/integrations/marketplace/) is built into Home Assistant 2026.11 and newer, and replaces HACS. It is under **Settings > Marketplace** and only administrators can open it. The first time you open it, accept the warning about community content.
 
-1. Go to **Settings > Marketplace** and select **Add from link** in the upper right corner.
-2. Under **GitHub link**, enter `https://github.com/wattnet/wattnet-home-assistant` and select **Add**. If you have not connected GitHub yet, the Marketplace asks you to do it now: it shows a code and a link, and you approve the connection on GitHub.
-3. Open the **Wattnet** page, select **Install**, check the version and select **Install** again.
+Wattnet is in the catalog of the Marketplace, so you do not have to add any repository.
+
+1. Go to **Settings > Marketplace** and search for **Wattnet**.
+2. Open the **Wattnet** page, select **Install**, check the version and select **Install** again.
 
 When the installation finishes, the Marketplace opens the setup of the integration if it can load right away. If not, restart Home Assistant when the Marketplace asks you to and add the integration as described below. Updates appear under **Settings > Updates**, and after an update you restart Home Assistant.
 
 !!! note "Coming from HACS"
     If you installed the integration with HACS, Home Assistant 2026.11 moves it to the Marketplace by itself and keeps it updated. You do not have to install it again.
 
+!!! note "Added as a custom repository"
+    If you added `https://github.com/wattnet/wattnet-home-assistant` by hand before Wattnet was in the catalog, there is nothing to do: it is the same repository, and the updates keep arriving.
+
+### With HACS
+
+On Home Assistant versions older than 2026.11 with [HACS](https://hacs.xyz/) installed, Wattnet is in the default catalog of HACS too: open **HACS**, search for **Wattnet**, select **Download** and restart Home Assistant.
+
 ### Manual
 
-On Home Assistant versions older than 2026.11, or without a GitHub account, copy the `custom_components/wattnet` folder of the [GitHub repository](https://github.com/wattnet/wattnet-home-assistant) into the `custom_components` folder of your Home Assistant configuration and restart Home Assistant.
+Without the Marketplace or HACS, copy the `custom_components/wattnet` folder of the [GitHub repository](https://github.com/wattnet/wattnet-home-assistant) into the `custom_components` folder of your Home Assistant configuration and restart Home Assistant.
 
 ## Set up the integration
 
