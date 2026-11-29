@@ -99,6 +99,10 @@ There is one exception. The statistics derived from your grid consumption need t
 
 The history of a sensor is recorded by Home Assistant each time the state changes, so it cannot be completed afterwards. The graphs of the dashboard use the statistics instead, which are filled in as explained above.
 
+### The Wattnet dashboard is not in the sidebar after updating Home Assistant
+
+Home Assistant has no public way for an integration to add a dashboard, so the Wattnet dashboard relies on internals of Home Assistant's dashboards. If a Home Assistant release changes them, the integration skips the dashboard instead of failing, and a later release of the integration brings it back. The sensors, the statistics and the totals of the Energy dashboard keep working without it.
+
 ### The arrow in the corner of a graph opens the History page and says the entity does not exist
 
 The graphs draw statistics, whose ids start with `wattnet:`, and those are not entities, so the History page cannot show them. The graph itself is correct.
