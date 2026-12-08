@@ -533,19 +533,24 @@ body {
 	}
 }
 
-/* Phones: the navigation drawer takes the whole screen. There is no overlay left to tap, so its
-   title, which already closes the drawer, gets a visible cross */
-@media screen and (max-width: 44.9375em) {
+/* Phones and tablets: the navigation drawer is a full height panel, half of the screen on tablets
+   and all of it on phones (see below). Its title, which already closes the drawer, gets a visible
+   cross, as there is no overlay left to tap on phones */
+@media screen and (max-width: 76.1875em) {
+	:root {
+		--wn-drawer-width: 50vw;
+	}
+
 	[dir="ltr"] .md-sidebar--primary {
-		left: -100vw;
+		left: calc(-1 * var(--wn-drawer-width));
 		top: 0;
-		width: 100vw;
+		width: var(--wn-drawer-width);
 		height: 100%;
 		border-radius: 0;
 	}
 
 	[dir="ltr"] [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
-		transform: translateX(100vw);
+		transform: translateX(var(--wn-drawer-width));
 	}
 
 	.md-nav--primary[data-md-level="0"] > .md-nav__title[for="__drawer"] {
@@ -587,6 +592,12 @@ body {
 		padding: 0.4rem;
 		font-size: 1rem;
 		cursor: pointer;
+	}
+}
+
+@media screen and (max-width: 44.9375em) {
+	:root {
+		--wn-drawer-width: 100vw;
 	}
 }
 
