@@ -4,7 +4,7 @@ site_description = "Real-time, historical and forecasted data on the carbon and 
 site_author = "Wattnet Team"
 site_url = "https://docs.wattnet.eu"
 
-copyright = "&copy; 2026 Spanish National Research Council (CSIC). All rights reserved."
+copyright = "&copy; 2026 Spanish National Research Council (CSIC). All rights reserved. &middot; <a href='https://wattnet.eu/terms'>Terms</a>"
 
 repo_url = "https://github.com/wattnet"
 repo_name = "wattnet"

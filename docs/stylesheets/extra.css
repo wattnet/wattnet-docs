@@ -512,6 +512,116 @@ body {
 	margin-right: 0;
 }
 
+/* Phones and tablets: the theme hides the logo, so show it, between the menu button and the wordmark */
+@media screen and (max-width: 76.1875em) {
+	.md-header__button.md-logo {
+		display: inline-block;
+		margin-left: 0.1rem;
+	}
+
+	.md-header__button[for="__drawer"] {
+		order: -1;
+	}
+
+	.md-header__button.md-logo + label + .md-header__title {
+		margin-left: 0;
+	}
+
+	/* Same baseline for both texts: centring their boxes leaves "wattnet" lower than the section name */
+	.brand-title {
+		align-items: baseline;
+	}
+}
+
+/* Phones: the navigation drawer takes the whole screen. There is no overlay left to tap, so its
+   title, which already closes the drawer, gets a visible cross */
+@media screen and (max-width: 44.9375em) {
+	[dir="ltr"] .md-sidebar--primary {
+		left: -100vw;
+		top: 0;
+		width: 100vw;
+		height: 100%;
+		border-radius: 0;
+	}
+
+	[dir="ltr"] [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
+		transform: translateX(100vw);
+	}
+
+	.md-nav--primary[data-md-level="0"] > .md-nav__title[for="__drawer"] {
+		position: relative;
+	}
+
+	.drawer-brand {
+		display: flex;
+		align-items: baseline;
+	}
+
+	.drawer-brand .wordmark {
+		font-size: 1.05rem;
+		font-weight: 800;
+	}
+
+	.drawer-brand .tag {
+		margin-left: 0.4rem;
+		padding-left: 0.4rem;
+		border-left: 1px solid var(--md-default-fg-color--lighter);
+		color: var(--md-default-fg-color--light);
+		font-size: 0.75rem;
+		font-weight: 400;
+	}
+
+	/* Same size as the logo in the header */
+	.md-nav--primary .md-nav__title[for="__drawer"] .md-logo img {
+		width: 1.2rem;
+		height: 1.2rem;
+		margin-top: 0.18rem;
+	}
+
+	.md-nav--primary[data-md-level="0"] > .md-nav__title[for="__drawer"]::after {
+		content: "✕";
+		position: absolute;
+		top: 50%;
+		right: 0.8rem;
+		transform: translateY(-50%);
+		padding: 0.4rem;
+		font-size: 1rem;
+		cursor: pointer;
+	}
+}
+
+/* Narrow phones: tighter header so that the section name still fits after the logo */
+@media screen and (max-width: 29.9375em) {
+	.md-header__button {
+		margin: 0.1rem 0;
+		padding: 0.3rem;
+	}
+
+	.md-header__title {
+		margin-right: 0;
+	}
+
+	.brand-title .wordmark {
+		font-size: 1.05rem;
+	}
+
+	.tag-switch {
+		margin-left: 0.4rem;
+		padding-left: 0.4rem;
+	}
+
+	.tag-switch .md-header__topic {
+		font-size: 0.75rem;
+	}
+}
+
+/* Smallest phones: no room for the section name, drop it with its divider */
+@media screen and (max-width: 22.4375em) {
+	.tag-switch {
+		display: none;
+	}
+}
+
 /* Section and page title are the same: nothing to switch to on scroll */
 .md-header__title[data-same] .md-header__topic {
 	opacity: 1;

@@ -11,7 +11,7 @@ hide:
 
 Wattnet makes the environmental cost of electricity visible and actionable. It aggregates real-time, historical and forecasted data on the **carbon** and **water** impact of electricity consumption across Europe, and exposes it through an open REST API.
 
-[Get Started :material-arrow-right:](user-guide/index.md){ .md-button .md-button--primary }
+[Get started :material-arrow-right:](user-guide/index.md){ .md-button .md-button--primary }
 [Explore the API :material-arrow-top-right:](https://api.wattnet.eu/docs){ .md-button }
 
 </div>
