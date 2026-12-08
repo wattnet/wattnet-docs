@@ -59,6 +59,7 @@
 	--md-primary-fg-color--light: #7aa3eb;
 	--md-primary-fg-color--dark: #5487e7;
 	--md-primary-bg-color: #ffffff;
+	--md-typeset-a-color: #2e63c2;
 
 	--md-accent-fg-color: #70a01b;
 	--md-accent-fg-color--transparent: rgba(112, 160, 27, 0.1);
@@ -124,18 +125,6 @@ body {
 .md-typeset pre,
 .md-typeset kbd {
 	font-weight: 500;
-}
-
-.md-typeset,
-.md-typeset h1,
-.md-typeset h2,
-.md-typeset h3,
-.md-typeset h4,
-.md-typeset h5,
-.md-typeset h6,
-.md-header__title,
-.md-tabs__link {
-	letter-spacing: 0.015em;
 }
 
 .md-header {
@@ -219,7 +208,7 @@ body {
 
 [data-md-color-scheme="default"] .md-footer-meta a:hover,
 [data-md-color-scheme="default"] .md-social__link:hover {
-	color: #5487e7;
+	color: #2e63c2;
 }
 
 /* Home page — landing-page style hero, mirrors wattnet.eu/about's plain
@@ -282,15 +271,15 @@ body {
 }
 
 .md-typeset .md-button--primary {
-	background-color: #c1e859;
-	border-color: #c1e859;
+	background-color: #94ce24;
+	border-color: #94ce24;
 	color: #000;
 	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
 }
 
 .md-typeset .md-button--primary:hover {
-	background-color: #94ce24;
-	border-color: #94ce24;
+	background-color: #7bb320;
+	border-color: #7bb320;
 	box-shadow: 0 0 10px rgba(148, 206, 36, 0.3);
 	color: #000;
 }
@@ -1072,4 +1061,9 @@ body {
 		overflow-y: hidden;
 		vertical-align: middle;
 	}
+}
+
+/* The Docker whale is much wider than tall: at the height of the other social icons it looks oversized */
+.md-social__link[href*="hub.docker.com"] svg {
+	max-height: 0.6rem;
 }
