@@ -918,6 +918,10 @@ body {
 .md-sidebar--primary .md-nav__link[href$="methodology/datasources/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/zone-definition/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/impact-factors/"]::before,
+.md-sidebar--primary .md-nav__link[href$="methodology/data-quality/"]::before,
+.md-sidebar--primary .md-nav__link[href$="methodology/water-impact/"]::before,
+.md-sidebar--primary .md-nav__link[href$="methodology/environmental-score/"]::before,
+.md-sidebar--primary .md-nav__link[href$="methodology/forecasting/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/flow-tracing/"]::before {
 	content: "";
 	flex: none;
@@ -1007,6 +1011,22 @@ body {
 
 .md-sidebar--primary .md-nav__link[href$="methodology/flow-tracing/"]::before {
 	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE4IDExaC0zLjE4QzE0LjQgOS44NCAxMy4zIDkgMTIgOXMtMi40Ljg0LTIuODIgMkg2Yy0uMzMgMC0yLS4xLTItMlY4YzAtMS44MyAxLjU0LTIgMi0yaDEwLjE4QzE2LjYgNy4xNiAxNy43IDggMTkgOGEzIDMgMCAwIDAgMy0zIDMgMyAwIDAgMC0zLTNjLTEuMyAwLTIuNC44NC0yLjgyIDJINkM0LjM5IDQgMiA1LjA2IDIgOHYxYzAgMi45NCAyLjM5IDQgNCA0aDMuMThjLjQyIDEuMTYgMS41MiAyIDIuODIgMnMyLjQtLjg0IDIuODItMkgxOGMuMzMgMCAyIC4xIDIgMnYxYzAgMS44My0xLjU0IDItMiAySDcuODJDNy40IDE2Ljg0IDYuMyAxNiA1IDE2YTMgMyAwIDAgMC0zIDMgMyAzIDAgMCAwIDMgM2MxLjMgMCAyLjQtLjg0IDIuODItMkgxOGMxLjYxIDAgNC0xLjA3IDQtNHYtMWMwLTIuOTMtMi4zOS00LTQtNG0xLTdhMSAxIDAgMCAxIDEgMSAxIDEgMCAwIDEtMSAxIDEgMSAwIDAgMS0xLTEgMSAxIDAgMCAxIDEtMU01IDIwYTEgMSAwIDAgMS0xLTEgMSAxIDAgMCAxIDEtMSAxIDEgMCAwIDEgMSAxIDEgMSAwIDAgMS0xIDEiLz48L3N2Zz4=");
+}
+
+.md-sidebar--primary .md-nav__link[href$="methodology/data-quality/"]::before {
+	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0ibTIzIDEyLTIuNC0yLjguMy0zLjctMy42LS44LTEuOS0zLjJMMTIgMyA4LjYgMS41IDYuNyA0LjdsLTMuNi44LjMgMy43TDEgMTJsMi40IDIuOC0uMyAzLjcgMy42LjggMS45IDMuMkwxMiAyMWwzLjQgMS41IDEuOS0zLjIgMy42LS44LS4zLTMuN3ptLTQuMyA0LjktMi43LjYtMS40IDIuNC0yLjYtMS4xLTIuNiAxLjFMOCAxNy41bC0yLjctLjYuMi0yLjhMMy43IDEybDEuOC0yLjEtLjItMi44TDggNi41bDEuNC0yLjRMMTIgNS4ybDIuNi0xLjFMMTYgNi41bDIuNy42LS4yIDIuOCAxLjggMi4xLTEuOCAyLjF6bS0yLjEtOS4zTDE4IDlsLTggOC00LTQgMS40LTEuNCAyLjYgMi42eiIvPjwvc3ZnPg==");
+}
+
+.md-sidebar--primary .md-nav__link[href$="methodology/water-impact/"]::before {
+	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDIwYTYgNiAwIDAgMS02LTZjMC00IDYtMTAuNzUgNi0xMC43NVMxOCAxMCAxOCAxNGE2IDYgMCAwIDEtNiA2Ii8+PC9zdmc+");
+}
+
+.md-sidebar--primary .md-nav__link[href$="methodology/environmental-score/"]::before {
+	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJBMTAgMTAgMCAwIDAgMiAxMmExMCAxMCAwIDAgMCAxMCAxMCAxMCAxMCAwIDAgMCAxMC0xMEExMCAxMCAwIDAgMCAxMiAybTAgMmE4IDggMCAwIDEgOCA4YzAgMi40LTEgNC41LTIuNyA2LTEuNC0xLjMtMy4zLTItNS4zLTJzLTMuOC43LTUuMyAyQzUgMTYuNSA0IDE0LjQgNCAxMmE4IDggMCAwIDEgOC04bTIgMS44OWMtLjM4LjAxLS43NC4yNi0uOS42NWwtMS4yOSAzLjIzLS4xLjIzYy0uNzEuMTMtMS4zLjYtMS41NyAxLjI2LS40MSAxLjAzLjA5IDIuMTkgMS4xMiAyLjZzMi4xOS0uMDkgMi42LTEuMTJjLjI2LS42Ni4xNC0xLjQyLS4yOS0xLjk4bC4xLS4yNiAxLjI5LTMuMjEuMDEtLjAzYy4yLS41MS0uMDUtMS4wOS0uNTYtMS4zLS4xMy0uMDUtLjI2LS4wNy0uNDEtLjA3TTEwIDZhMSAxIDAgMCAwLTEgMSAxIDEgMCAwIDAgMSAxIDEgMSAwIDAgMCAxLTEgMSAxIDAgMCAwLTEtMU03IDlhMSAxIDAgMCAwLTEgMSAxIDEgMCAwIDAgMSAxIDEgMSAwIDAgMCAxLTEgMSAxIDAgMCAwLTEtMW0xMCAwYTEgMSAwIDAgMC0xIDEgMSAxIDAgMCAwIDEgMSAxIDEgMCAwIDAgMS0xIDEgMSAwIDAgMC0xLTEiLz48L3N2Zz4=");
+}
+
+.md-sidebar--primary .md-nav__link[href$="methodology/forecasting/"]::before {
+	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0ibTMgMTQgLjUuMDdMOC4wNyA5LjVhMS45NSAxLjk1IDAgMCAxIC41Mi0xLjkxYy43OC0uNzkgMi4wNC0uNzkgMi44MiAwIC41My41Mi43IDEuMjYuNTIgMS45MWwyLjU3IDIuNTcuNS0uMDdjLjE4IDAgLjM1IDAgLjUuMDdsMy41Ny0zLjU3QzE5IDguMzUgMTkgOC4xOCAxOSA4YTIgMiAwIDAgMSAyLTIgMiAyIDAgMCAxIDIgMiAyIDIgMCAwIDEtMiAyYy0uMTggMC0uMzUgMC0uNS0uMDdsLTMuNTcgMy41N2MuMDcuMTUuMDcuMzIuMDcuNWEyIDIgMCAwIDEtMiAyIDIgMiAwIDAgMS0yLTJsLjA3LS41LTIuNTctMi41N2MtLjMyLjA3LS42OC4wNy0xIDBMNC45MyAxNS41IDUgMTZhMiAyIDAgMCAxLTIgMiAyIDIgMCAwIDEtMi0yIDIgMiAwIDAgMSAyLTIiLz48L3N2Zz4=");
 }
 
 /* Compact cards: an icon next to the title, one line below, little height */

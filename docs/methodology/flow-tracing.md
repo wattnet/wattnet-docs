@@ -6,20 +6,19 @@ tags:
 
 # Flow Tracing
 
-These examples illustrate the flow tracing methodology used to attribute
-power flows in a simplified power network. The examples demonstrate how
-generation from different sources is traced through the network to
-various loads.
+The electricity consumed in a zone is not only what is generated there: part of it is imported from its neighbours, which may in turn be importing it from further away. A zone with little coal of its own can still consume coal power generated two borders away.
 
-They also show how the result of applying the flow tracing algorithm is
-used in Wattnet to compute the contribution of each generator to the
-load at each node.
+**Flow tracing** works out where the consumed electricity really comes from. It assumes that each zone mixes everything it generates and imports, and that both its consumption and its exports carry that same mix. Applying this to all zones at once gives, for each one, the share of its consumption that was generated in every other zone. Wattnet runs it for every 15-minute interval.
+
+## Balancing the Data
+
+Reported figures do not always add up. If the measured load of a zone is higher than its generation plus imports minus exports, Wattnet raises its generation to cover the difference. If a zone has no load data, it makes sure that at least 1% of its generation and imports is consumed locally.
 
 ## Basic Example
 
 Consider a simple network with four nodes
-(Z`<sub>`{=html}1`</sub>`{=html}, Z`<sub>`{=html}2`</sub>`{=html},
-Z`<sub>`{=html}3`</sub>`{=html}, Z`<sub>`{=html}4`</sub>`{=html}). Each
+(Z<sub>1</sub>, Z<sub>2</sub>,
+Z<sub>3</sub>, Z<sub>4</sub>). Each
 node has a generator with a specified power output (in MW), and there
 are power flows between the nodes as shown below:
 
@@ -135,44 +134,25 @@ $$
 Using the upstream-looking flow tracing algorithm, we can compute the
 contribution of each generator to the load at each node.
 
----
-
-Load / Generation G`<sub>`{=html}1`</sub>`{=html} G`<sub>`{=html}2`</sub>`{=html} G`<sub>`{=html}3`</sub>`{=html} G`<sub>`{=html}4`</sub>`{=html}
-
----
-
-**L`<sub>`{=html}1`</sub>`{=html}** $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{11} \cdot G_1$ $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{12} \cdot G_2$ $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{13} \cdot G_3$ $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{14} \cdot G_4$
-
-**L`<sub>`{=html}2`</sub>`{=html}** $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{21} \cdot G_1$ $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{22} \cdot G_2$ $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{23} \cdot G_3$ $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{24} \cdot G_4$
-
-**L`<sub>`{=html}3`</sub>`{=html}** $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{31} \cdot G_1$ $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{32} \cdot G_2$ $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{33} \cdot G_3$ $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{34} \cdot G_4$
-
-**L`<sub>`{=html}4`</sub>`{=html}** $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{41} \cdot G_1$ $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{42} \cdot G_2$ $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{43} \cdot G_3$ $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{44} \cdot G_4$
-
----
+| Load / Generation | G<sub>1</sub> | G<sub>2</sub> | G<sub>3</sub> | G<sub>4</sub> |
+| --- | --- | --- | --- | --- |
+| **L<sub>1</sub>** | $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{11} \cdot G_1$ | $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{12} \cdot G_2$ | $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{13} \cdot G_3$ | $C_1 \cdot (\mathbf{A_u}^T)^{-1}_{14} \cdot G_4$ |
+| **L<sub>2</sub>** | $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{21} \cdot G_1$ | $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{22} \cdot G_2$ | $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{23} \cdot G_3$ | $C_2 \cdot (\mathbf{A_u}^T)^{-1}_{24} \cdot G_4$ |
+| **L<sub>3</sub>** | $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{31} \cdot G_1$ | $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{32} \cdot G_2$ | $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{33} \cdot G_3$ | $C_3 \cdot (\mathbf{A_u}^T)^{-1}_{34} \cdot G_4$ |
+| **L<sub>4</sub>** | $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{41} \cdot G_1$ | $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{42} \cdot G_2$ | $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{43} \cdot G_3$ | $C_4 \cdot (\mathbf{A_u}^T)^{-1}_{44} \cdot G_4$ |
 
 This table shows how the load at each node is met by generation from
 different sources, illustrating the flow tracing methodology in action.
 The actual numerical values can be computed by performing the matrix
 multiplication and applying the contribution factors, as follows:
 
----
-
-Load / Generation G`<sub>`{=html}1`</sub>`{=html} G`<sub>`{=html}2`</sub>`{=html} G`<sub>`{=html}3`</sub>`{=html} G`<sub>`{=html}4`</sub>`{=html} Total
-
----
-
-**L`<sub>`{=html}1`</sub>`{=html}** 35000 0 0 0 35000
-
-**L`<sub>`{=html}2`</sub>`{=html}** 4600 46000 0 0 50600
-
-**L`<sub>`{=html}3`</sub>`{=html}** 300 3000 22500 0 25800
-
-**L`<sub>`{=html}4`</sub>`{=html}** 100 1000 7500 20000 28600
-
-**Total** **40000** **50000** **30000** **20000** **140000**
-
----
+| Load / Generation | G<sub>1</sub> | G<sub>2</sub> | G<sub>3</sub> | G<sub>4</sub> | Total |
+| --- | --- | --- | --- | --- | --- |
+| **L<sub>1</sub>** | 35000 | 0 | 0 | 0 | 35000 |
+| **L<sub>2</sub>** | 4600 | 46000 | 0 | 0 | 50600 |
+| **L<sub>3</sub>** | 300 | 3000 | 22500 | 0 | 25800 |
+| **L<sub>4</sub>** | 100 | 1000 | 7500 | 20000 | 28600 |
+| **Total** | **40000** | **50000** | **30000** | **20000** | **140000** |
 
 ### Distribution and Composition Vectors Defined in Wattnet
 
@@ -183,26 +163,26 @@ follows:
   generation from each source to each load. This is essentially
   reading the table above by columns. The percentage is
   $C_i \cdot (\mathbf{A_u}^T)^{-1}_{ij}$. In this case:
-    - Z`<sub>`{=html}1`</sub>`{=html} distribution vector:
+    - Z<sub>1</sub> distribution vector:
       $[0.875, 0.115, 0.0075, 0.0025]$
-    - Z`<sub>`{=html}2`</sub>`{=html} distribution vector:
+    - Z<sub>2</sub> distribution vector:
       $[0.0, 0.92, 0.06, 0.02]$
-    - Z`<sub>`{=html}3`</sub>`{=html} distribution vector:
+    - Z<sub>3</sub> distribution vector:
       $[0.0, 0.0, 0.75, 0.25]$
-    - Z`<sub>`{=html}4`</sub>`{=html} distribution vector:
+    - Z<sub>4</sub> distribution vector:
       $[0.0, 0.0, 0.0, 1.0]$
 - **Composition Vector:** Represents the composition (percentage) of
   each load that is met by each generation source. This is essentially
   reading the table above by rows. The percentage is
   $\frac{C_i \cdot (\mathbf{A_u}^T)^{-1}_{ij} \cdot G_j}{L_i}$. In
   this case:
-    - Z`<sub>`{=html}1`</sub>`{=html} composition vector:
+    - Z<sub>1</sub> composition vector:
       $[1.0, 0.0, 0.0, 0.0]$
-    - Z`<sub>`{=html}2`</sub>`{=html} composition vector:
+    - Z<sub>2</sub> composition vector:
       $[0.0909090909090909, 0.9090909090909091, 0.0, 0.0]$
-    - Z`<sub>`{=html}3`</sub>`{=html} composition vector:
+    - Z<sub>3</sub> composition vector:
       $[0.0116279069767442, 0.116279069767442, 0.872093023255814, 0.0]$
-    - Z`<sub>`{=html}4`</sub>`{=html} composition vector:
+    - Z<sub>4</sub> composition vector:
       $[0.0034965034965035, 0.034965034965035, 0.262237762237762, 0.6993006993006993]$
 
 These vectors provide insights into how power generation is distributed
@@ -217,36 +197,34 @@ that zone.
 
 Given the local footprints for each zone as follows:
 
-Zone Local Footprint (gCO`<sub>`{=html}2`</sub>`{=html}/kWh)
-
----
-
-Z`<sub>`{=html}1`</sub>`{=html} 100
-Z`<sub>`{=html}2`</sub>`{=html} 200
-Z`<sub>`{=html}3`</sub>`{=html} 300
-Z`<sub>`{=html}4`</sub>`{=html} 400
+| Zone | Local footprint (gCO<sub>2</sub>eq/kWh) |
+| --- | --- |
+| Z<sub>1</sub> | 100 |
+| Z<sub>2</sub> | 200 |
+| Z<sub>3</sub> | 300 |
+| Z<sub>4</sub> | 400 |
 
 The global footprint for each zone can be calculated as follows:
 
-- **Global Footprint for Z`<sub>`{=html}1`</sub>`{=html}:**
+- **Global Footprint for Z<sub>1</sub>:**
 
     $$
       \text{Global Footprint}_{Z_1}
       = 1.0 \cdot 100 + 0.0 \cdot 200 + 0.0 \cdot 300 + 0.0 \cdot 400
-      = 100 \, \text{gCO}_2/\text{kWh}
+      = 100 \, \text{gCO}_2\text{eq}/\text{kWh}
     $$
 
-- **Global Footprint for Z`<sub>`{=html}2`</sub>`{=html}:**
+- **Global Footprint for Z<sub>2</sub>:**
 
     $$
       \text{Global Footprint}_{Z_2}
       = 0.0909090909090909 \cdot 100
       + 0.9090909090909091 \cdot 200
       + 0.0 \cdot 300 + 0.0 \cdot 400
-      = 190.909090909091 \, \text{gCO}_2/\text{kWh}
+      = 190.909090909091 \, \text{gCO}_2\text{eq}/\text{kWh}
     $$
 
-- **Global Footprint for Z`<sub>`{=html}3`</sub>`{=html}:**
+- **Global Footprint for Z<sub>3</sub>:**
 
     $$
       \text{Global Footprint}_{Z_3}
@@ -254,10 +232,10 @@ The global footprint for each zone can be calculated as follows:
       + 0.116279069767442 \cdot 200
       + 0.872093023255814 \cdot 300
       + 0.0 \cdot 400
-      = 286.046511627907 \, \text{gCO}_2/\text{kWh}
+      = 286.046511627907 \, \text{gCO}_2\text{eq}/\text{kWh}
     $$
 
-- **Global Footprint for Z`<sub>`{=html}4`</sub>`{=html}:**
+- **Global Footprint for Z<sub>4</sub>:**
 
     $$
       \text{Global Footprint}_{Z_4}
@@ -265,5 +243,9 @@ The global footprint for each zone can be calculated as follows:
       + 0.034965034965035 \cdot 200
       + 0.262237762237762 \cdot 300
       + 0.6993006993006993 \cdot 400
-      = 365.734265734266 \, \text{gCO}_2/\text{kWh}
+      = 365.734265734266 \, \text{gCO}_2\text{eq}/\text{kWh}
     $$
+
+## Reference
+
+M. Castrillo, J. Iglesias Blanco, J. Sáinz-Pardo Díaz and Á. López García, "Wattnet: Matching electricity consumption with low-carbon, low-water footprint energy supply", *Sustainable Computing: Informatics and Systems*, vol. 52, 101473, 2026. [doi:10.1016/j.suscom.2026.101473](https://doi.org/10.1016/j.suscom.2026.101473)

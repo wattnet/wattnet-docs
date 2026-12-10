@@ -115,8 +115,9 @@ region.
 
 ### Current Zone List
 
-The following table lists the zones currently defined in Wattnet, along
-with their attributes:
+The following table lists the zones defined in Wattnet, along with their
+attributes. A zone being defined does not guarantee that data is available
+for it, since that depends on what its operator publishes.
 
 | Wattnet Zone Code | Zone Name | Country | Bidding Zone | Control Area | EIC |
 | --- | --- | --- | --- | --- | --- |
@@ -225,3 +226,7 @@ faithful to the nature of the original data.
 
 The zone definition data files used by Wattnet are published at
 [github.com/wattnet/wattnet-data/tree/main/zones](https://github.com/wattnet/wattnet-data/tree/main/zones).
+
+## Reference
+
+M. Castrillo, J. Iglesias Blanco, J. Sáinz-Pardo Díaz and Á. López García, "Wattnet: Matching electricity consumption with low-carbon, low-water footprint energy supply", *Sustainable Computing: Informatics and Systems*, vol. 52, 101473, 2026. [doi:10.1016/j.suscom.2026.101473](https://doi.org/10.1016/j.suscom.2026.101473)

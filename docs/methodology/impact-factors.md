@@ -158,3 +158,7 @@ The values come mainly from Vanham et al. 2019, a study of the water consumption
 
 The footprint factor data files used by Wattnet are published at
 [github.com/wattnet/wattnet-data/tree/main/footprint](https://github.com/wattnet/wattnet-data/tree/main/footprint).
+
+## Reference
+
+M. Castrillo, J. Iglesias Blanco, J. Sáinz-Pardo Díaz and Á. López García, "Wattnet: Matching electricity consumption with low-carbon, low-water footprint energy supply", *Sustainable Computing: Informatics and Systems*, vol. 52, 101473, 2026. [doi:10.1016/j.suscom.2026.101473](https://doi.org/10.1016/j.suscom.2026.101473)

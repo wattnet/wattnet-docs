@@ -52,7 +52,7 @@ Wattnet makes the environmental cost of electricity visible and actionable. It a
 
 - :material-chart-timeline: **Forecasted data**
 
-    Day-ahead forecasts for carbon intensity and generation mix.
+    Carbon and water forecasts up to 72 hours ahead.
 
 - :material-water: **Water footprint**
 
