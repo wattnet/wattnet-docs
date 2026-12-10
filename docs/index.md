@@ -56,7 +56,7 @@ Wattnet makes the environmental cost of electricity visible and actionable. It a
 
 - :material-water: **Water footprint**
 
-    Water consumption and withdrawal metrics for each energy source.
+    Water consumption metrics for each energy source.
 
 - :material-map: **Zone coverage**
 

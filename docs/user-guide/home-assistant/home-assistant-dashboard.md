@@ -17,7 +17,7 @@ Open **Settings > Devices & services**, then the Wattnet integration and the dev
 | Sensor | Unit | What it is |
 | --- | --- | --- |
 | Carbon footprint | `gCO2/kWh` | Grams of CO2 emitted to produce each kWh of the zone. |
-| Water footprint | `L/kWh` | Litres of water used to produce each kWh. |
+| Water footprint | `L/kWh` | Litres of water consumed to produce each kWh. |
 | Water impact | `stress-L/kWh` | The water footprint weighted by how scarce water is in the zone. |
 | Environmental score | 0 to 100 | How the zone ranks against the others. Higher is better. |
 | Statistics consolidated until | timestamp | Diagnostic. The first hour whose data Wattnet has not consolidated yet. |

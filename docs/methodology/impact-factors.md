@@ -69,7 +69,13 @@ calculations, including their sources and methodologies for determination.
   [World Nuclear Association Report](https://world-nuclear.org/images/articles/comparison_of_lifecycle1.pdf)<br>
   Year: 2011, Scope: Life-cycle
 
-## Water Use per Electricity Production Type
+## Water Consumption per Electricity Production Type
+
+Water consumption is the volume of water consumed or dissipated per kWh of electricity generated. It does not represent total water withdrawal.
+
+!!! info
+
+    Withdrawal and consumption are different metrics. Wattnet currently provides consumption factors only, not separate withdrawal factors.
 
 | Wattnet Production Types | ENTSO-E Production Types | Class | Operation (Liters/kWh) | Life-cycle (Liters/kWh) |
 | --- | --- | --- | --- | --- |

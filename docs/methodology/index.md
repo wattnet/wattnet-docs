@@ -14,7 +14,7 @@ This section documents how Wattnet calculates carbon and water footprints, from 
 
 - :material-leaf: **[Footprint Factors](impact-factors.md)**
 
-    The carbon intensity and water use factors applied per production type, with sources.
+    The carbon intensity and water consumption factors applied per production type, with sources.
 
 - :material-transit-connection-variant: **[Flow Tracing](flow-tracing.md)**
 
