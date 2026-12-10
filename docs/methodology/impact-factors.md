@@ -6,10 +6,35 @@ tags:
 
 # Footprint Factors
 
-This page outlines the environmental footprint factors used in Wattnet's
-calculations, including their sources and methodologies for determination.
+A footprint factor is the environmental cost of generating one kilowatt-hour (kWh) of electricity with a given production type. Wattnet combines these factors with the generation mix of each zone, including imports, to calculate the footprint of the electricity consumed there. It uses two factors:
+
+- **Carbon intensity**: greenhouse gas emissions, in gCO₂eq/kWh.
+- **Water consumption**: water consumed, in litres per kWh.
+
+## Operational and Life-cycle Scopes
+
+Each factor is provided for two scopes:
+
+| Scope | What it includes |
+| --- | --- |
+| **Operational** | Only what happens while the plant generates electricity, such as the gases released by burning fuel or the water evaporated for cooling. |
+| **Life-cycle** | The whole life of the technology: extracting, processing and transporting fuel, manufacturing equipment, building the plant, operating it, decommissioning it and managing its waste. |
+
+Technologies that burn no fuel, such as wind, solar or nuclear, have no operational carbon emissions. Their life-cycle emissions are above zero, mainly because of materials, manufacturing, construction and, for nuclear, the fuel supply chain.
+
+The values come from published studies, each with its own assumptions and system boundaries, so they are representative averages and not measurements of a specific plant. The sources are listed below each table.
 
 ## Carbon Intensity (gCO<sub>2</sub>eq/kWh)
+
+Carbon intensity is the mass of greenhouse gases emitted per kWh of electricity generated.
+
+Carbon dioxide (CO₂) is not the only gas that warms the climate: methane (CH₄) and nitrous oxide (N₂O), among others, do too, and much more strongly per gram. **CO₂ equivalent (CO₂eq)** expresses all of them in a single unit: the amount of CO₂ that would cause the same warming over a given period, usually 100 years. For example, according to the [IPCC Fifth Assessment Report](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf), 1 g of methane is equivalent to about 28 g of CO₂.
+
+The operational values come mainly from the IPCC and, for oil and waste, from Red Eléctrica de España. The life-cycle values come mainly from the UNECE life cycle assessment of electricity generation, completed with other studies where it has no data.
+
+!!! info "Why is biomass higher in operation than over its life cycle?"
+
+    The operational value counts the CO₂ released at the chimney when biomass is burned. The life-cycle value considers that the plants absorbed CO₂ while growing, which offsets most of those emissions.
 
 | Wattnet Production Type | ENTSO-E Production Types | Class | Emission Level | **Operational gCO₂eq/kWh** | **Life-cycle gCO₂eq/kWh** |
 | --- | --- | --- | --- | --- | --- |
@@ -71,7 +96,9 @@ calculations, including their sources and methodologies for determination.
 
 ## Water Consumption per Electricity Production Type
 
-Water consumption is the volume of water consumed or dissipated per kWh of electricity generated. It does not represent total water withdrawal.
+Water consumption is the volume of water consumed or dissipated per kWh of electricity generated. It does not represent total water withdrawal: water that is taken from a river, lake or aquifer and then returned, as in many cooling systems, is withdrawn but not consumed.
+
+The values come mainly from Vanham et al. 2019, a study of the water consumption of the European Union energy sector, and from the UNECE life cycle assessment. Two technologies stand out: hydro reservoirs, because water evaporates from their surface, and life-cycle biomass, because of the water needed to grow the feedstock.
 
 !!! info
 
