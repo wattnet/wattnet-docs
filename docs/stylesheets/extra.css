@@ -263,7 +263,7 @@ body {
 
 /* Buttons — mirrors wattnet.eu's btn-primary / btn-outline (global.css) and the portal's .btn */
 .md-typeset .md-button {
-	border-radius: 0.5rem;
+	border-radius: 999px;
 	font-weight: 500;
 	padding: 0.75em 1.5em;
 	margin-right: 1rem;
