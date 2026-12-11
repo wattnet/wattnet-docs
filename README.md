@@ -25,6 +25,8 @@ Documentation for the [wattnet](https://wattnet.eu) platform,
 published at [docs.wattnet.eu](https://docs.wattnet.eu). Built with
 [Zensical](https://zensical.org/).
 
+![Home page of the documentation](.github/screenshots/home.png)
+
 ## Development
 
 Requires Python ≥ 3.10 and [Poetry](https://python-poetry.org/) ≥ 2.0.
