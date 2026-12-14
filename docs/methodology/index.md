@@ -44,6 +44,10 @@ graph LR
 
     How Wattnet finds where the electricity consumed in each zone was generated.
 
+- :material-lightning-bolt: **[Production Types](production-types.md)**
+
+    The generation technologies Wattnet distinguishes, with their colour and icon.
+
 - :material-leaf: **[Footprint Factors](impact-factors.md)**
 
     The carbon intensity and water consumption factors applied per production type, with sources.

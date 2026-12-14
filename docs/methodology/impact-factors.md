@@ -36,6 +36,8 @@ The operational values come mainly from the IPCC and, for oil and waste, from Re
 
     The operational value counts the CO₂ released at the chimney when biomass is burned. The life-cycle value considers that the plants absorbed CO₂ while growing, which offsets most of those emissions.
 
+![Operational and life-cycle carbon intensity of each production type](../assets/images/methodology/factors-carbon.svg)
+
 | Wattnet Production Type | ENTSO-E Production Types | Class | Emission Level | **Operational gCO₂eq/kWh** | **Life-cycle gCO₂eq/kWh** |
 | --- | --- | --- | --- | --- | --- |
 | Biomass | Biomass | Renewable | High Emission | 1030<sup>[1](#ref1)</sup> | 230<sup>[2](#ref2)</sup> |
@@ -103,6 +105,8 @@ The values come mainly from Vanham et al. 2019, a study of the water consumption
 !!! info
 
     Withdrawal and consumption are different metrics. Wattnet currently provides consumption factors only, not separate withdrawal factors.
+
+![Operational and life-cycle water consumption of each production type](../assets/images/methodology/factors-water.svg)
 
 | Wattnet Production Types | ENTSO-E Production Types | Class | Operation (Liters/kWh) | Life-cycle (Liters/kWh) |
 | --- | --- | --- | --- | --- |
