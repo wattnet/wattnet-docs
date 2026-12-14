@@ -18,7 +18,7 @@ $$
 \text{Water impact} = \text{Water footprint} \times \frac{\text{AWARE factor}}{100}
 $$
 
-The water footprint is expressed in litres per kWh (see [Footprint Factors](impact-factors.md)) and the water impact in **stress-litres per kWh**. Water impact is calculated with the operational water footprint and the factor of the zone for the month in question.
+The water footprint is expressed in litres per kWh (see [Footprint Factors](footprint-factors.md)) and the water impact in **stress-litres per kWh**. Water impact is calculated with the operational water footprint and the factor of the zone for the month in question.
 
 For example, the same footprint of 2 L/kWh in Spain results in:
 

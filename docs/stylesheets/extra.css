@@ -917,7 +917,7 @@ body {
 .md-sidebar--primary .md-nav__link[href$="home-assistant/home-assistant-reference/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/datasources/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/zone-definition/"]::before,
-.md-sidebar--primary .md-nav__link[href$="methodology/impact-factors/"]::before,
+.md-sidebar--primary .md-nav__link[href$="methodology/footprint-factors/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/data-quality/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/water-impact/"]::before,
 .md-sidebar--primary .md-nav__link[href$="methodology/environmental-score/"]::before,
@@ -1005,7 +1005,7 @@ body {
 	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0ibTIwLjUgMy0uMTYuMDNMMTUgNS4xIDkgMyAzLjM2IDQuOWMtLjIxLjA3LS4zNi4yNS0uMzYuNDhWMjAuNWEuNS41IDAgMCAwIC41LjVsLjE2LS4wM0w5IDE4LjlsNiAyLjEgNS42NC0xLjljLjIxLS4wNy4zNi0uMjUuMzYtLjQ4VjMuNWEuNS41IDAgMCAwLS41LS41TTEwIDUuNDdsNCAxLjR2MTEuNjZsLTQtMS40em0tNSAuOTkgMy0xLjAxdjExLjdsLTMgMS4xNnptMTQgMTEuMDgtMyAxLjAxVjYuODZsMy0xLjE2eiIvPjwvc3ZnPg==");
 }
 
-.md-sidebar--primary .md-nav__link[href$="methodology/impact-factors/"]::before {
+.md-sidebar--primary .md-nav__link[href$="methodology/footprint-factors/"]::before {
 	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE3IDhDOCAxMCA1LjkgMTYuMTcgMy44MiAyMS4zNGwxLjg5LjY2Ljk1LTIuM2MuNDguMTcuOTguMyAxLjM0LjNDMTkgMjAgMjIgMyAyMiAzYy0xIDItOCAyLjI1LTEzIDMuMjVTMiAxMS41IDIgMTMuNXMxLjc1IDMuNzUgMS43NSAzLjc1QzcgOCAxNyA4IDE3IDgiLz48L3N2Zz4=");
 }
 

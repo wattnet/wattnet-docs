@@ -7,7 +7,7 @@ tags:
 
 # Production Types
 
-A production type is the technology or fuel that generates the electricity. Wattnet groups the production types published by the [datasources](datasources.md) into the types below, and uses them to report generation and to apply the [footprint factors](impact-factors.md). Each type has its own colour and icon.
+A production type is the technology or fuel that generates the electricity. Wattnet groups the production types published by the [datasources](datasources.md) into the types below, and uses them to report generation and to apply the [footprint factors](footprint-factors.md). Each type has its own colour and icon.
 
 The value under each name is what you pass as `production_type` when querying the [API](../user-guide/api/api-usage.md).
 

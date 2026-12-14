@@ -1,4 +1,4 @@
-"""Draw the footprint factor charts from the tables in impact-factors.md.
+"""Draw the footprint factor charts from the tables in footprint-factors.md.
 
 Run after changing a factor: python3 scripts/plot_factors.py
 """
@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PAGE = (DOCS / "methodology/impact-factors.md").read_text()
+PAGE = (DOCS / "methodology/footprint-factors.md").read_text()
 # Same colours as the production type badges.
 COLOURS = dict(
     re.findall(r"\.gen--(\w+) \{ background: (#\w{6})", (DOCS / "stylesheets/extra.css").read_text())
