@@ -538,19 +538,19 @@ body {
    cross, as there is no overlay left to tap on phones */
 @media screen and (max-width: 76.1875em) {
 	:root {
-		--wn-drawer-width: 50vw;
+		--wattnet-drawer-width: 50vw;
 	}
 
 	[dir="ltr"] .md-sidebar--primary {
-		left: calc(-1 * var(--wn-drawer-width));
+		left: calc(-1 * var(--wattnet-drawer-width));
 		top: 0;
-		width: var(--wn-drawer-width);
+		width: var(--wattnet-drawer-width);
 		height: 100%;
 		border-radius: 0;
 	}
 
 	[dir="ltr"] [data-md-toggle="drawer"]:checked ~ .md-container .md-sidebar--primary {
-		transform: translateX(var(--wn-drawer-width));
+		transform: translateX(var(--wattnet-drawer-width));
 	}
 
 	.md-nav--primary[data-md-level="0"] > .md-nav__title[for="__drawer"] {
@@ -597,7 +597,7 @@ body {
 
 @media screen and (max-width: 44.9375em) {
 	:root {
-		--wn-drawer-width: 100vw;
+		--wattnet-drawer-width: 100vw;
 	}
 }
 
