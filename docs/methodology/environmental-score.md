@@ -16,7 +16,7 @@ $$
 
 where:
 
-- $C$ is the [carbon footprint](impact-factors.md) of the zone, normalised between 0 and 1.
+- $C$ is the [carbon footprint](footprint-factors.md) of the zone, normalised between 0 and 1.
 - $W$ is the [water impact](water-impact.md) of the zone, normalised between 0 and 1.
 - The weights, 0.71 for carbon and 0.29 for water, are derived from the Environmental Footprint weighting factors of the European Commission's Joint Research Centre (JRC).
 

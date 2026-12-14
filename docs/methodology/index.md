@@ -48,7 +48,7 @@ graph LR
 
     The generation technologies Wattnet distinguishes, with their colour and icon.
 
-- :material-leaf: **[Footprint Factors](impact-factors.md)**
+- :material-leaf: **[Footprint Factors](footprint-factors.md)**
 
     The carbon intensity and water consumption factors applied per production type, with sources.
 
