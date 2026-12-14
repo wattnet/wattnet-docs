@@ -1208,3 +1208,61 @@ body {
 .md-social__link[href*="hub.docker.com"] svg {
 	max-height: 0.6rem;
 }
+
+/* Production type badges. Colours: wattnet-brand `--wattnet-gen-*`. */
+.md-typeset .gen {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	width: 2.2rem;
+	height: 2.2rem;
+	border-radius: 50%;
+	color: #ffffff;
+}
+
+.md-typeset .gen svg {
+	width: 1.2rem; /* whole pixels of margin inside the circle */
+	height: 1.2rem;
+}
+
+/* The pickaxe fills its whole box, so it looks bigger than the rest. */
+.md-typeset .gen--coal svg {
+	width: 1rem;
+	height: 1rem;
+}
+
+/* Bottom-heavy glyphs look low even when their box is centred. */
+.md-typeset .gen--gas svg,
+.md-typeset .gen--oil svg,
+.md-typeset .gen--marine svg,
+.md-typeset .gen--hydro_reservoir svg {
+	transform: translateY(-1px);
+}
+
+.md-typeset .gen--biomass { background: #61a55b; }
+.md-typeset .gen--coal { background: #525d6f; }
+.md-typeset .gen--gas { background: #eb7300; }
+.md-typeset .gen--geothermal { background: #ff949d; }
+.md-typeset .gen--hydro_pumped_storage { background: #004542; }
+.md-typeset .gen--hydro_reservoir { background: #009ab1; }
+.md-typeset .gen--hydro_river { background: #46eef5; }
+.md-typeset .gen--marine { background: #104393; }
+.md-typeset .gen--nuclear { background: #ad34a9; }
+.md-typeset .gen--oil { background: #b61b1e; }
+.md-typeset .gen--other { background: #b4bbcc; }
+.md-typeset .gen--other_renewable { background: #8fcd21; }
+.md-typeset .gen--solar { background: #f5db45; }
+.md-typeset .gen--waste { background: #9f6d54; }
+.md-typeset .gen--wind_offshore { background: #0079ef; }
+.md-typeset .gen--wind_onshore { background: #6ea3ff; }
+.md-typeset .gen--biomass,
+.md-typeset .gen--gas,
+.md-typeset .gen--geothermal,
+.md-typeset .gen--hydro_reservoir,
+.md-typeset .gen--hydro_river,
+.md-typeset .gen--other,
+.md-typeset .gen--other_renewable,
+.md-typeset .gen--solar,
+.md-typeset .gen--wind_onshore {
+	color: #0b1c38;
+}
