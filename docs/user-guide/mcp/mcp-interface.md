@@ -14,6 +14,8 @@ MCP is an open protocol that lets an AI application, such as a coding assistant 
 
 Wattnet runs an MCP server at `https://mcp.wattnet.eu/mcp`. It is not another service with its own data: it is another way into the same one, next to the [RESTful API](../api/api-access.md).
 
+![The landing page of the MCP interface, with the server URL](../../assets/images/mcp/landing.png){ loading=lazy }
+
 ## How it relates to the API
 
 Each tool of the server runs the endpoint of the API with the same name, so everything is the same on both sides:
