@@ -4,7 +4,7 @@ site_description = "Real-time, historical and forecasted data on the carbon and 
 site_author = "Wattnet Team"
 site_url = "https://docs.wattnet.eu"
 
-copyright = "&copy; 2026 Spanish National Research Council (CSIC). All rights reserved. &middot; <a href='https://wattnet.eu/terms'>Terms</a>"
+copyright = "&copy; 2026 Spanish National Research Council (CSIC). All rights reserved. &middot; <a href='https://wattnet.eu/terms'>Terms</a> &middot; <a href='https://wattnet.eu/privacy'>Privacy</a>"
 
 repo_url = "https://github.com/wattnet"
 repo_name = "wattnet"
@@ -58,8 +58,6 @@ nav = [
     { "Environmental Score" = "methodology/environmental-score.md" },
     { "Forecasting" = "methodology/forecasting.md" },
   ] },
-  { "Architecture" = "architecture/index.md" },
-  { "Technical Reference" = "reference/index.md" },
 ]
 
 extra_css = ["stylesheets/extra.css"]
@@ -126,11 +124,6 @@ name = "wattnet.eu"
 icon = "fontawesome/brands/github"
 link = "https://github.com/wattnet"
 name = "Wattnet on GitHub"
-
-[[project.extra.social]]
-icon = "wattnet/docker"
-link = "https://hub.docker.com/u/wattnet"
-name = "Wattnet on Docker Hub"
 
 [project.markdown_extensions.abbr]
 [project.markdown_extensions.admonition]

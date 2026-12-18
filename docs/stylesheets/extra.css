@@ -1204,11 +1204,6 @@ body {
 	}
 }
 
-/* The Docker whale is much wider than tall: at the height of the other social icons it looks oversized */
-.md-social__link[href*="hub.docker.com"] svg {
-	max-height: 0.6rem;
-}
-
 /* Production type badges. Colours: wattnet-brand `--wattnet-gen-*`. */
 .md-typeset .gen {
 	display: inline-flex;
