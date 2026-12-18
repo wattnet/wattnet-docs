@@ -77,11 +77,11 @@ Each limit counts all your credentials together.
 
 ### Your access level
 
-The **Access** page shows your level, what it allows and how many credentials you use.
+The **Access** page shows your level, what it allows, your zones and how many credentials you use.
 
 ![The Access page of the developer portal, with the level of the account](../../assets/images/developer-portal/access.png)
 
-To ask for a higher level, press **Request a higher level**, choose the level and say why you need it.
+To ask for a higher level, press **Request a higher level**, choose Research or Evaluation and say why you need it.
 
 ![Choosing the level to ask for](../../assets/images/developer-portal/request-level-choose.png)
 
@@ -94,3 +94,23 @@ The Wattnet team reads the request and approves or rejects it with a note, and t
 ![The Access page while a request is waiting for review](../../assets/images/developer-portal/access-pending.png)
 
 When it is approved, the new level applies in the portal, usually without signing out, and to your credentials the next time they get a token. You do not need to create new credentials. The levels and their limits are in the [User Access Policy](user-access-policy.md).
+
+### Enterprise
+
+Choose **Enterprise**, tell the team your company, the countries you are interested in, how many accounts you need and how you will use the data, and press **Get a quote**.
+
+![Asking for a quote](../../assets/images/developer-portal/request-quote.png)
+
+The team contacts you to agree the contract. The request stays waiting until your account is in the contract, and then you are told.
+
+### Your zones
+
+On a Free or an Evaluation account, press **Choose my zones** (later **Change my zone**) and pick from the list. The [User Access Policy](user-access-policy.md#zones-of-an-account) says how many you can have and when you can change them.
+
+![Changing the zone of a Free account](../../assets/images/developer-portal/change-zone.png)
+
+To change them before you are allowed to, press **Request other zone configuration** and the team decides. An Enterprise account asks for other countries with **Change the countries of my contract**. One request can wait at a time: if you need something else meanwhile, get in touch through [wattnet.eu/contact](https://wattnet.eu/contact).
+
+An Evaluation shows its zones and the last day it is valid.
+
+![The Access page of an Evaluation account](../../assets/images/developer-portal/access-evaluation.png)

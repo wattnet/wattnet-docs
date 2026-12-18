@@ -83,7 +83,7 @@ The integration creates one device with its sensors and adds the **Wattnet** das
 
 ## Monitor more zones
 
-One entry is created per zone. To monitor more zones, press **Add service** in the Wattnet integration page and repeat the steps above. With several zones the dashboard compares them all.
+One entry is created per zone. To monitor more zones, press **Add service** in the Wattnet integration page and repeat the steps above. With several zones the dashboard compares them all. Your account can read only [its zones](../access/user-access-policy.md#zones-of-an-account): a Free account has one.
 
 ## Change the zone
 

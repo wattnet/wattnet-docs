@@ -18,7 +18,7 @@ Wattnet makes the environmental cost of electricity visible and actionable. It a
 
 ## Explore the docs
 
-<div class="grid cards cards--linked cards--4col" markdown>
+<div class="grid cards cards--linked cards--2col" markdown>
 
 - :material-book-open-variant: **[User Guide](user-guide/index.md)**
 
@@ -27,14 +27,6 @@ Wattnet makes the environmental cost of electricity visible and actionable. It a
 - :material-flask-outline: **[Methodology](methodology/index.md)**
 
     How carbon and water footprints are calculated.
-
-- :material-sitemap-outline: **[Architecture](architecture/index.md)**
-
-    System overview, C4 diagrams, and design decisions.
-
-- :material-api: **[Technical Reference](reference/index.md)**
-
-    Deployment and configuration of `wattnet-api`, `wattnet-core`, and `wattnet-forecast`.
 
 </div>
 
