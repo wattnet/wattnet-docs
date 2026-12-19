@@ -52,7 +52,7 @@ The results follow the [API Data Model](../api/api-data-model.md), and the resol
 
 ## Example prompts
 
-Ask in plain language: the agent chooses the tools, finds the zone codes and makes the calls. The agent can ask only for the [zones of your account](../access/user-access-policy.md#zones-of-an-account). The prompts that compare several zones, or name a zone that is not yours, need a level that includes them.
+Ask in plain language: the agent chooses the tools, finds the zone codes and makes the calls. The agent can ask only for the [zones of your account](../access/user-access-policy.md#4-zones-of-an-account). The prompts that compare several zones, or name a zone that is not yours, need a level that includes them.
 
 | Prompt | What the agent does |
 | --- | --- |

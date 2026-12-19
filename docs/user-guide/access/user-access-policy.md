@@ -40,7 +40,7 @@ No account needed. It covers this documentation, the [dashboard](../dashboard-wa
 
 ### Free
 
-The level of every registered account, free of charge and with no approval. You choose one zone, and you can change it once every 30 days or by request.
+The level of every registered account, free of charge and with no approval. It gives access to one zone of your choice, see [Zones of an account](#4-zones-of-an-account).
 
 - **Allowed**: personal, educational and non-commercial use, including your own applications and dashboards with a visible credit.
 - **Not allowed**: commercial use, production use for a commercial service, redistributing or bulk extracting Wattnet data, and sharing your credentials with other people.
@@ -54,16 +54,16 @@ For research, academic and institutional users who need broader access: every zo
 
 ### Evaluation
 
-Temporary access to try Wattnet before a contract, with an end date. It is free of charge, subject to eligibility and approval. It has limits on the rate and on the volume: requests per day, concurrent requests and query range. You choose up to 5 zones. You can add zones until you reach 5; to replace or remove one, ask the team.
+Temporary access to try Wattnet before a contract. It lasts 14 days unless another length is agreed, and to extend it you ask the team before it ends, through [wattnet.eu/contact](https://wattnet.eu/contact). It is free of charge, subject to eligibility and approval. It has limits on the rate and on the volume: requests per day, concurrent requests and query range. It gives access to up to 5 zones of your choice, see [Zones of an account](#4-zones-of-an-account).
 
 - **Allowed**: testing and evaluating Wattnet for a limited time, nothing else.
 - **Not allowed**: production use, customer-facing or revenue-generating services, standing in for an Enterprise service, bulk extraction or redistribution of the data, and sharing your credentials with other people.
 
-When the end date passes, the account goes back to Free: tokens get the Free limits at once, you choose your Free zone again and the credentials used for the Evaluation are disabled.
+When the end date passes, the account goes back to Free: tokens get the Free limits at once and you choose your Free zone again. Only one credential stays active, your oldest one: the others are disabled, not deleted, and you can swap which one is active.
 
 ### Enterprise
 
-For organisations that use Wattnet commercially or build it into products or services. It is a paid service, given by contract only. The geographic scope is contracted by countries: each contracted country includes all its Wattnet bidding zones, also the ones Wattnet adds later. A contract may cover several accounts: they share the countries, and each account has its own limits and credentials.
+For organisations that use Wattnet commercially or build it into products or services. It is a paid service, given by contract only. The geographic scope is contracted by countries, see [Zones of an account](#4-zones-of-an-account). A contract may cover several accounts: they share the countries, and each account has its own limits and credentials.
 
 - **Allowed**: commercial and production use, in the countries of the contract.
 - **Not allowed**: zones of countries outside the contract, and sharing credentials outside your organisation.
@@ -74,9 +74,18 @@ For needs that the standard levels do not cover: higher limits, longer ranges, m
 
 Support is the same at every level: the levels differ in capacity and data, not in the help you get.
 
-## Zones of an account
+## 4. Zones of an account
 
-Free, Evaluation and Enterprise accounts can query only their zones. Choose them in the **Access** page of the developer portal, see [Account Management](account-management.md#your-zones). An account with no zone gets an error in every data query until it has one.
+Free, Evaluation and Enterprise accounts can query only their zones. An account with no zone gets an error in every data query until it has one. Research accounts can query every zone.
+
+| Level | Zones | Who chooses | How they change |
+| --- | --- | --- | --- |
+| Free | 1 | You | Once every 30 days, or by request |
+| Evaluation | Up to 5 | You | You add zones until you have 5. To replace or remove one, ask the team |
+| Enterprise | All the zones of the countries of the contract, also the ones Wattnet adds later | The contract | By asking the team, which may need a change of the agreement |
+
+Free and Evaluation accounts choose them in the developer portal, see [Account Management](account-management.md#your-zones).
+
 
 - A query without `zone` or `lat` and `lon` answers for all the zones of your account.
 - `imports` and `exports` are allowed when either end of the exchange is one of your zones.
@@ -85,21 +94,19 @@ Free, Evaluation and Enterprise accounts can query only their zones. Choose them
 
 A new zone reaches your credentials the next time they get a token, within an hour.
 
-**Attribution is mandatory** at every level: whenever you show, publish or share Wattnet data, or results based on it, credit the source visibly, with the text of the [Wattnet terms](https://wattnet.eu/terms).
-
-## 4. Credentials
+## 5. Credentials
 
 Credentials belong to an account. How many you can have depends on the level, and you create them in the [developer portal](https://developers.wattnet.eu), see [Account Management](account-management.md#credentials). Credentials are personal to the account: they must not be shared in a way that gets around the limits or the security controls.
 
 The limits are counted **per account**: all the credentials of an account share them, so more credentials do not give more capacity.
 
-## 5. How the limits work
+## 6. How the limits work
 
 A query beyond a limit is refused with an error that says which one, and a request over the rate is answered `429 Too Many Requests` with the time to wait. [Querying the API](../api/api-usage.md#limits-of-your-access-level) lists the errors and what to do.
 
 On top of the limits of the level, Wattnet protects the service against excessive, abusive or automated traffic, for example with request filtering, concurrency limits and controls by network. These protections do not replace the limits of an account, and a shared institutional network is not treated as one account. A level is therefore not an unconditional quota.
 
-## 6. Fair use
+## 7. Fair use
 
 Use Wattnet so that you do not harm its availability or performance for others. You must not get around the limits by:
 
@@ -112,13 +119,17 @@ Use Wattnet so that you do not harm its availability or performance for others. 
 
 Wattnet may apply further measures when they are needed to keep the service available and fair.
 
-## 7. Changing your level
+## 8. Attribution
+
+Attribution is mandatory at every level: whenever you show, publish or share Wattnet data, or results based on it, credit the source visibly, with the text of the [Wattnet terms](https://wattnet.eu/terms).
+
+## 9. Changing your level
 
 Ask for a higher level in the **Access** page of the [developer portal](https://developers.wattnet.eu), as explained in [Account Management](account-management.md#your-access-level). Wattnet may ask for more information to decide, or to protect the service. Evaluation is offered to Free accounts. For Enterprise, the request starts a conversation about the contract: the level applies once the contract is set up.
 
 If a level goes down, the credentials you already have are not revoked, unless security, compliance or the terms require it. You cannot create more while you are above the new allowance.
 
-## 8. Changes to this policy
+## 10. Changes to this policy
 
 Wattnet may add, change or retire levels and their limits. When a change affects existing users in a material way, Wattnet gives notice as the terms say.
 

@@ -62,18 +62,13 @@ From then on, **Sign in with** that provider signs you in to the same account, w
 
 Create one `client_id` and `client_secret` per service, regenerate a secret, disable or delete a credential and get a token to try by hand. The steps are in [API Access](../api/api-access.md#1-create-a-credential).
 
-### Usage
+### Your zones
 
-How your credentials use the API against what your [access level](user-access-policy.md) allows, and what to look at.
+On a Free or an Evaluation account, choose them when you create your first credential, or press **Choose my zones** (later **Change my zone**) and pick from the list. The [User Access Policy](user-access-policy.md#4-zones-of-an-account) says how many you can have and when you can change them.
 
-![The usage page](../../assets/images/developer-portal/usage.png)
+![Changing the zone of a Free account](../../assets/images/developer-portal/change-zone.png)
 
-- **Your level against its limits**: the requests per minute of your busiest minute in the last 7 days, the data a query may ask for and the endpoints included, and whether any request was refused for asking for more.
-- **Calls to the API**: the calls of the last 24 hours, 7 and 30 days, per day, per group of endpoints and per credential (status, errors and what it mostly asks for).
-- **What to check**: what the figures point to, the most important first. For example, requests refused with a `403` because the query went beyond your level.
-- **Tokens**: the tokens each credential asked for, the rejected requests, the distinct IP addresses and the last token. It helps you spot a credential nobody uses any more, or one used from an unexpected place.
-
-Each limit counts all your credentials together.
+To change them before you are allowed to, press **Request different zones** and the team decides. An Enterprise account asks for other countries with **Change the countries of my contract**. One request can wait at a time: if you need something else meanwhile, get in touch through [wattnet.eu/contact](https://wattnet.eu/contact).
 
 ### Your access level
 
@@ -103,14 +98,23 @@ Choose **Enterprise**, tell the team your company, the countries you are interes
 
 The team contacts you to agree the contract. The request stays waiting until your account is in the contract, and then you are told.
 
-### Your zones
-
-On a Free or an Evaluation account, press **Choose my zones** (later **Change my zone**) and pick from the list. The [User Access Policy](user-access-policy.md#zones-of-an-account) says how many you can have and when you can change them.
-
-![Changing the zone of a Free account](../../assets/images/developer-portal/change-zone.png)
-
-To change them before you are allowed to, press **Request other zone configuration** and the team decides. An Enterprise account asks for other countries with **Change the countries of my contract**. One request can wait at a time: if you need something else meanwhile, get in touch through [wattnet.eu/contact](https://wattnet.eu/contact).
+### Evaluation
 
 An Evaluation shows its zones and the last day it is valid.
 
 ![The Access page of an Evaluation account](../../assets/images/developer-portal/access-evaluation.png)
+
+When it ends, the account goes back to Free: you choose your Free zone again, your oldest credential stays active and the others are disabled. See the [User Access Policy](user-access-policy.md#evaluation).
+
+### Usage
+
+How your credentials use the API against what your [access level](user-access-policy.md) allows, and what to look at.
+
+![The usage page](../../assets/images/developer-portal/usage.png)
+
+- **Your level against its limits**: the requests per minute of your busiest minute in the last 7 days, the data a query may ask for and the endpoints included, and whether any request was refused for asking for more.
+- **Calls to the API**: the calls of the last 24 hours, 7 and 30 days, per day, per group of endpoints and per credential (status, errors and what it mostly asks for).
+- **What to check**: what the figures point to, the most important first. For example, requests refused with a `403` because the query went beyond your level.
+- **Tokens**: the tokens each credential asked for, the rejected requests, the distinct IP addresses and the last token. It helps you spot a credential nobody uses any more, or one used from an unexpected place.
+
+Each limit counts all your credentials together.

@@ -49,7 +49,7 @@ Filter by coordinates instead of a zone code:
 df = client.get_load(lat=40.4, lon=-3.7)
 ```
 
-Without `zone` the call returns every zone your [account](../access/user-access-policy.md#zones-of-an-account) can query.
+Without `zone` the call returns every zone your [account](../access/user-access-policy.md#4-zones-of-an-account) can query.
 
 ## The columns of a series
 

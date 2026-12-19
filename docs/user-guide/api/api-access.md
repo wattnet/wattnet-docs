@@ -59,6 +59,8 @@ The token carries your access level, so a change of level reaches your credentia
 
 Send the token as a Bearer token:
 
+A Free or an Evaluation account can query only [its zones](../access/user-access-policy.md#4-zones-of-an-account): replace `ES` in the examples with one of yours.
+
 ```bash
 curl --compressed "https://api.wattnet.eu/v1/footprints?zone=ES&footprint_type=carbon" \
   -H "Authorization: Bearer <your_token>"
