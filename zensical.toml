@@ -15,6 +15,7 @@ nav = [
     { "Overview" = "user-guide/index.md" },
     { "Dashboard" = [
       { "Dashboard Walkthrough" = "user-guide/dashboard-walkthrough.md" },
+      { "Wattnet Intelligence" = "user-guide/wattnet-intelligence.md" },
     ] },
     { "Access" = [
       { "User Access Policy" = "user-guide/access/user-access-policy.md" },
