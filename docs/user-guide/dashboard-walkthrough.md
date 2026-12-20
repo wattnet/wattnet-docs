@@ -24,6 +24,7 @@ exchanges, explore historical trends in the zone detail panel, and use the
 - Explore historical trends in the zone detail panel.
 - Use the 72-hour forecast to plan energy-intensive workloads at the
   greenest moment.
+- Ask about the data, or tell the map what to show, with [Wattnet Intelligence](wattnet-intelligence.md).
 
 ## Getting started
 

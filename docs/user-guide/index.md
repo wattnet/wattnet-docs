@@ -4,11 +4,15 @@ This section explains how to use the Wattnet platform, from exploring the intera
 
 ## Dashboard
 
-<div class="grid cards cards--linked cards--1col cards--plain" markdown>
+<div class="grid cards cards--linked cards--2col cards--plain" markdown>
 
 - :material-view-dashboard-outline: **[Dashboard Walkthrough](dashboard-walkthrough.md)**
 
     How to use the interactive dashboard, with a video walkthrough.
+
+- :wattnet-bot: **[Wattnet Intelligence](wattnet-intelligence.md)**
+
+    The AI assistant of the dashboard: ask about the data or tell the map what to show.
 
 </div>
 
