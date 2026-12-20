@@ -20,7 +20,7 @@ Sign in to the [developer portal](https://developers.wattnet.eu) with your Wattn
 
 !!! info "No account yet?"
 
-    Press **Sign in** and then **Register**, and fill in the form. Once your email is verified you can create credentials right away, with the [Free level](../access/user-access-policy.md#free). If you linked a third-party account to your Wattnet account, you can also sign in with it, see [Account Management](../access/account-management.md#linking-a-third-party-account).
+    Press **Sign in** and then **Register**, and fill in the form. Once your email is verified you have the [Free level](../access/user-access-policy.md#free): choose your zone on the **Access** page and create your credential. If you linked a third-party account to your Wattnet account, you can also sign in with it, see [Account Management](../access/account-management.md#linking-a-third-party-account).
 
     ![The sign-in page, with the Register button](../../assets/images/developer-portal/sign-in-page.png)
 
@@ -58,6 +58,8 @@ The token carries your access level, so a change of level reaches your credentia
 ## 3. Query the API
 
 Send the token as a Bearer token:
+
+A Free or an Evaluation account can query only [its zones](../access/user-access-policy.md#4-zones-of-an-account): replace `ES` in the examples with one of yours.
 
 ```bash
 curl --compressed "https://api.wattnet.eu/v1/footprints?zone=ES&footprint_type=carbon" \

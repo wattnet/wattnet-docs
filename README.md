@@ -50,9 +50,7 @@ poetry run zensical build
 docs/
 ├── index.md              # landing page
 ├── user-guide/            # end-user documentation
-├── methodology/           # carbon and water footprint calculation methodology
-├── architecture/          # system overview, C4 diagrams, design decisions
-└── reference/             # deployment, configuration, and API reference
+└── methodology/           # carbon and water footprint calculation methodology
 ```
 
 ## License

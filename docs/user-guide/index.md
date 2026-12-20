@@ -18,7 +18,7 @@ This section explains how to use the Wattnet platform, from exploring the intera
 
 - :material-shield-account-outline: **[User Access Policy](access/user-access-policy.md)**
 
-    The access levels (Public, Free, Research and Enterprise), their limits and how to change level.
+    The access levels (Public, Free, Research, Evaluation and Enterprise), their limits and how to change level.
 
 - :material-account-cog-outline: **[Account Management](access/account-management.md)**
 

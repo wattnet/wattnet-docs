@@ -52,7 +52,7 @@ The results follow the [API Data Model](../api/api-data-model.md), and the resol
 
 ## Example prompts
 
-Ask in plain language: the agent chooses the tools, finds the zone codes and makes the calls. These prompts work at the Free level, which allows one zone per call and the last 7 days; the agent makes one call per zone when you ask for several.
+Ask in plain language: the agent chooses the tools, finds the zone codes and makes the calls. The agent can ask only for the [zones of your account](../access/user-access-policy.md#4-zones-of-an-account). The prompts that compare several zones, or name a zone that is not yours, need a level that includes them.
 
 | Prompt | What the agent does |
 | --- | --- |
@@ -63,7 +63,7 @@ Ask in plain language: the agent chooses the tools, finds the zone codes and mak
 | *What was the best time to charge an electric car in Spain in the last 7 days, by carbon footprint?* | Calls `get_footprints` for `ES` over the week and looks for the lowest hours. |
 | *Is the Wattnet service up, and are its data sources up to date?* | Calls `get_status`. |
 
-A range longer than your level allows, older data or the forecast need the Research level: the tool then answers with the `code` of the limit, as explained below, and the agent tells you.
+A range longer than your level allows, older data or the forecast need a higher level: the tool then answers with the `code` of the limit, as explained below, and the agent tells you.
 
 ## Limits and errors
 
@@ -75,7 +75,7 @@ A limit of the level is not an HTTP error: the call answers `200` and the result
 {"code": "zone_limit_exceeded", "detail": "This access level allows 1 zone per query: say it with zone, or with lat and lon.", "status": 403}
 ```
 
-The codes are the same as in the API and are explained in [Querying the API](../api/api-usage.md#limits-of-your-access-level): `endpoint_group_not_allowed`, `zone_limit_exceeded`, `range_limit_exceeded`, `history_limit_exceeded` and `forecast_not_allowed`. An agent should read the `code` and ask again with fewer zones or a shorter range.
+The codes are the same as in the API and are explained in [Querying the API](../api/api-usage.md#limits-of-your-access-level): `endpoint_group_not_allowed`, `zone_limit_exceeded`, `range_limit_exceeded`, `history_limit_exceeded`, `forecast_not_allowed`, `zone_not_selected` and `zone_not_contracted`. An agent should read the `code` and ask again with fewer zones or a shorter range.
 
 These are the HTTP answers of the server itself:
 
