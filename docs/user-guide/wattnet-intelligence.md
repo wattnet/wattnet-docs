@@ -8,6 +8,8 @@ tags:
 
 Wattnet Intelligence is the AI assistant of the [Wattnet Dashboard](https://dashboard.wattnet.eu), currently in beta. Ask about Europe's electricity data in plain language, or tell it what to show on the map. It needs no account. Open it with the robot button at the bottom left of the map.
 
+![Wattnet Intelligence answering why the carbon footprint of Poland is high](../assets/images/dashboard/wattnet-intelligence.webp)
+
 ## Show something on the map
 
 Name a zone, a metric or some dates, and the map and the zone panel change to match.
