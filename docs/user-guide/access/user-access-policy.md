@@ -18,7 +18,7 @@ It is read together with the [Wattnet terms](https://wattnet.eu/terms). Where th
 | --- | :---: | :---: | :---: | :---: | :---: |
 | Account | Not required | Required | Required | Required | Required |
 | Active API credentials | 0 | 1 | 10 | 2 | 20 |
-| Zones of the account | - | 1, you choose it | All | Up to 5, you choose them | Those of the countries of the contract |
+| Zones of the account | - | 1, you choose it | All | Up to 5, you choose them | The subscribed ones |
 | Maximum range of a query | - | 7 days | 31 days | 7 days | 365 days |
 | Historical data | - | Last 7 days | All available | Last 14 days | All available |
 | Forecasts | - | No | Yes | Yes | Yes |
