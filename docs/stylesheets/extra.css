@@ -688,7 +688,6 @@ body {
 }
 
 /* Screenshots: a thin edge and rounded corners, so a white page does not glare in the dark theme and a dark one does not blend into the light page */
-.md-typeset p > img[src*="images/dashboard/"],
 .md-typeset p > img[src*="images/developer-portal/"],
 .md-typeset p > img[src*="images/api/"],
 .md-typeset p > img[src*="images/account/"],
@@ -901,7 +900,6 @@ body {
 
 /* Sidebar: the same icon as the card of the page, in front of each page of the menu */
 .md-sidebar--primary .md-nav__link[href$="dashboard-walkthrough/"]::before,
-.md-sidebar--primary .md-nav__link[href$="wattnet-intelligence/"]::before,
 .md-sidebar--primary .md-nav__link[href$="access/user-access-policy/"]::before,
 .md-sidebar--primary .md-nav__link[href$="access/account-management/"]::before,
 .md-sidebar--primary .md-nav__link[href$="api/api-access/"]::before,
@@ -937,10 +935,6 @@ body {
 
 .md-sidebar--primary .md-nav__link[href$="dashboard-walkthrough/"]::before {
 	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE5IDV2MmgtNFY1ek05IDV2Nkg1VjV6bTEwIDh2NmgtNHYtNnpNOSAxN3YySDV2LTJ6TTIxIDNoLTh2Nmg4ek0xMSAzSDN2MTBoOHptMTAgOGgtOHYxMGg4em0tMTAgNEgzdjZoOHoiLz48L3N2Zz4=");
-}
-
-.md-sidebar--primary .md-nav__link[href$="wattnet-intelligence/"]::before {
-	--nav-icon: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NiIgZmlsbD0iY3VycmVudENvbG9yIj48cGF0aCBkPSJNMzEuNSAxN0MxOSAxOSAxNC41IDExIDE1LjUgNC41IDI3IDMuNSAzMyA4LjUgMzEuNSAxN1pNMzIuNSAxN0M0NSAxOSA0OS41IDExIDQ4LjUgNC41IDM3IDMuNSAzMSA4LjUgMzIuNSAxN1oiLz48cGF0aCBkPSJNMzAgMTRoNHYxM2gtNHoiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMyAyNWgxOGExNyAxNyAwIDAgMSAxNyAxN3Y1YTE3IDE3IDAgMCAxLTE3IDE3SDIzQTE3IDE3IDAgMCAxIDYgNDd2LTVhMTcgMTcgMCAwIDEgMTctMTdaTTI0IDMzYTEyIDEyIDAgMCAwIDAgMjRoMTZhMTIgMTIgMCAwIDAgMC0yNFoiLz48cGF0aCBkPSJNMjUuNSAzOC41YTMuNzUgMy43NSAwIDAgMSAzLjc1IDMuNzV2NS41YTMuNzUgMy43NSAwIDAgMS03LjUgMHYtNS41YTMuNzUgMy43NSAwIDAgMSAzLjc1LTMuNzVaTTM4LjUgMzguNWEzLjc1IDMuNzUgMCAwIDEgMy43NSAzLjc1djUuNWEzLjc1IDMuNzUgMCAwIDEtNy41IDB2LTUuNWEzLjc1IDMuNzUgMCAwIDEgMy43NS0zLjc1WiIvPjxyZWN0IHg9IjAiIHk9IjM2IiB3aWR0aD0iNSIgaGVpZ2h0PSIxNiIgcng9IjIuNSIvPjxyZWN0IHg9IjU5IiB5PSIzNiIgd2lkdGg9IjUiIGhlaWdodD0iMTYiIHJ4PSIyLjUiLz48L3N2Zz4=");
 }
 
 .md-sidebar--primary .md-nav__link[href$="access/user-access-policy/"]::before {
